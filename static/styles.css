@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #edfff1;
+}
+
+.content {
+    text-align: center;
+    font-family: 'Google Sans', Arial, sans-serif;
+}
+
+h1 {
+    font-family: 'BBH Hegarty', Verdana, sans-serif;
+    background-image: url("https://img.pixers.pics/pho_wat(s3:700/FO/12/00/84/05/0/700_FO120084050_0cb6a477b13acf6a15147bc0e113efdb.jpg,700,700,cms:2018/10/5bd1b6b8d04b8_220x50-watermark.png,over,480,650,jpg)/wall-murals-military-camouflage-seamless-pattern-blue-color-vector-illustration.jpg.jpg");
+    font-size: 90px;
+    color: white;
+    -webkit-text-stroke: 1px black;
+    padding: 20px;
+}
+
+img {
+    width: 300px;
+}
+
+.image {
+    background-image: url("https://pictures.altai-travel.com/1920x0/mount-everest-aerial-view-himalayas-istock-3745.jpg");
+    background-position: center;
+}
+
+.alert {
+    font-size: 25px;
+    color: white;
+    -webkit-text-stroke: red 0.6px;
+    font-weight: bold;
+    background-color: #16B73B;
+    padding: 5px;
+}

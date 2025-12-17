@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CamoKid's Gift Tracker!</title>
+        <script src="./main.js" defer></script>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+        <div class="content">
+            <h1>CamoKid's Gift Tracker!</h1>
+            <div class="image">
+                <img src="https://haxmas.hackclub.com/haxmas-logo.png">
+            </div>
+            <div class="alert">
+                <marquee>Tracking gifts since 2025</marquee>
+            </div>
+            <br>
+            <form id="giftForm">
+                <label for="name">First name: </label>
+                <input id="name" type="text" name="name" required>
+                <br>
+                <label for="gift">Gift: </label>
+                <input id="gift" type="text" name="gift" required>
+                <br>
+                <input type="submit" value="Submit!">
+            </form>
+            <div id="gifts"></div>
+        </div>
+    </body>
+</html>
